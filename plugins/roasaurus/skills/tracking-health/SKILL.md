@@ -20,7 +20,7 @@ them with `execute_read`.
    for whether a platform accepted them. Consent: use the consent mode and the consent findings they return.
 2. Without `admin:read`, or when a tool returns no delivery or consent data: say that purchase-event acceptance and consent
    cannot be checked from this connection, and point to Data quality in the ROASaurus app. `admin:read` comes with a named
-   API key that an owner or admin creates with that scope (Store settings › API & data); the plugin's browser sign-in does
+   API key that an owner or admin creates with that scope (Settings › API); the plugin's browser sign-in does
    not ask for it. Do not infer acceptance from `ad_performance`, `attribution` or platform-reported conversions, and do not
    infer consent from `web_analytics`.
 3. Steps marked who=merchant need the merchant's own login or clicks (Shopify app embed, ad platform logins, billing): say
