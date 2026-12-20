@@ -24,5 +24,9 @@
     "tiktok-ads"
   ],
   "repository": "https://github.com/roasaurus/claude-code",
+  "documentationUrl": "https://roasaurus.com/integrations/mcp/claude-code",
+  "supportUrl": "https://roasaurus.com/help",
+  "privacyPolicyUrl": "https://roasaurus.com/privacy",
+  "termsOfServiceUrl": "https://roasaurus.com/terms",
   "license": "MIT"
 }
