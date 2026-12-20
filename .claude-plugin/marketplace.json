@@ -1,13 +1,18 @@
 {
   "name": "roasaurus",
-  "owner": { "name": "ROASaurus", "email": "hello@roasaurus.com" },
-  "metadata": { "description": "The ROASaurus plugin for Claude Code: the MCP server plus skills and commands for ad audits." },
+  "owner": {
+    "name": "ROASaurus",
+    "email": "hello@roasaurus.com"
+  },
+  "metadata": {
+    "description": "The ROASaurus plugin for Claude Code: the MCP server plus skills, commands and an analyst agent for webshop profit and ad analysis."
+  },
   "plugins": [
     {
       "name": "roasaurus",
       "source": "./plugins/roasaurus",
-      "description": "Profit, attribution and ad performance of your webshop in Claude Code, with ad audits and change proposals for your approval.",
-      "version": "1.1.1",
+      "description": "Profit, attribution, ads, customers, products, search and tracking of your webshop in Claude Code, with change proposals for your approval.",
+      "version": "1.3.0",
       "category": "marketing",
       "homepage": "https://roasaurus.com/integrations/mcp/claude-code"
     }

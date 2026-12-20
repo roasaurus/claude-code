@@ -1,7 +1,8 @@
 {
   "name": "roasaurus",
-  "version": "1.1.1",
-  "description": "Profit, attribution and ad performance of your webshop in Claude Code, with ad audits and change proposals for your approval.",
+  "displayName": "ROASaurus",
+  "version": "1.3.0",
+  "description": "Profit, attribution, ads, customers, products, search and tracking of your webshop in Claude Code: 22 skills, 22 commands and an analyst agent, with change proposals for your approval.",
   "author": {
     "name": "ROASaurus",
     "email": "hello@roasaurus.com",
@@ -16,7 +17,11 @@
     "attribution",
     "google-ads",
     "meta-ads",
-    "mcp"
+    "mcp",
+    "analytics",
+    "ltv",
+    "seo",
+    "tiktok-ads"
   ],
   "repository": "https://github.com/roasaurus/claude-code",
   "license": "MIT"

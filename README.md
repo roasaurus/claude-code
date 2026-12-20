@@ -1,7 +1,7 @@
 # ROASaurus for Claude Code
 
-A Claude Code plugin marketplace with one plugin, `roasaurus`: the ROASaurus MCP server plus skills and commands for
-ad audits, wasted spend and tracking health on your webshop's ad accounts.
+A Claude Code plugin marketplace with one plugin, `roasaurus`: the ROASaurus MCP server plus 22 skills, 22 commands and an
+analyst agent for your webshop's profit, ads, customers, products, search and tracking.
 
 ## Install
 
