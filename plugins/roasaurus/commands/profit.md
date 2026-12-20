@@ -2,9 +2,9 @@
 description: "Profit and loss report with contribution margins"
 argument-hint: "[7|14|30|90]"
 ---
-Run the profit-report skill for this store. Arguments: $ARGUMENTS
+Run the profit-report skill for this store. The arguments typed after the command, if any, follow at the end as an ARGUMENTS line.
 
-Read a number of days from the arguments (ignore them if the line above still shows a literal placeholder). Days must be 7,
+Read a number of days from the arguments. Days must be 7,
 14, 30 or 90 (with or without "d" or "days"); without days use 30. For any other number of days, reply only with
 the valid options (7, 14, 30, 90) and stop.
 

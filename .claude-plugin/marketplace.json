@@ -12,7 +12,7 @@
       "name": "roasaurus",
       "source": "./plugins/roasaurus",
       "description": "Profit, attribution, ads, customers, products, search and tracking of your webshop in Claude Code, with change proposals for your approval.",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "category": "marketing",
       "homepage": "https://roasaurus.com/integrations/mcp/claude-code"
     }

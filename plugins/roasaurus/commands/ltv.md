@@ -1,8 +1,6 @@
 ---
 description: "Customer lifetime value, repeat purchases, subscriptions and audiences"
 ---
-Run the customer-ltv skill for this store. Arguments: $ARGUMENTS
-
-Ignore the arguments if the line above still shows a literal placeholder.
+Run the customer-ltv skill for this store. The arguments typed after the command, if any, follow at the end as an ARGUMENTS line.
 
 Read-only: change nothing.

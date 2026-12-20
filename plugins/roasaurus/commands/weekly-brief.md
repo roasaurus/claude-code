@@ -2,9 +2,9 @@
 description: "Weekly brief: profit, goals, what changed and the open action plan"
 argument-hint: "[7|14|30|90]"
 ---
-Run the weekly-brief skill for this store. Arguments: $ARGUMENTS
+Run the weekly-brief skill for this store. The arguments typed after the command, if any, follow at the end as an ARGUMENTS line.
 
-Read a number of days from the arguments (ignore them if the line above still shows a literal placeholder). Days must be 7,
+Read a number of days from the arguments. Days must be 7,
 14, 30 or 90 (with or without "d" or "days"); without days use 7. For any other number of days, reply only with
 the valid options (7, 14, 30, 90) and stop.
 
